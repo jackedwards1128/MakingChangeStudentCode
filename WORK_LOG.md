@@ -1,9 +1,12 @@
 Name: YOUR NAME HERE
 
-| Date    |  Time  |                                     Update |
-|:--------|:------:|-------------------------------------------:|
-| April 5 | 9-10pm | I tried to write abstract, efficient code. |
-|         |        |                                            |
+| Date | Time |                                                                                                                                                                                                                                                                                                                                                   Update |
+|:-----|:----:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| V1   |      | The google doc link I submitted showcases the work I did to gnaw at this problem initially. I was thinking about how if you knew the answer to one problem, how could that inform the answer to a multiple of that problem? Like, if you knew how many ways you could make 10, could that support an easy calculation for the amount of ways to make 20? |
+|      |      |                                                                                                                                This thinking didn't pan out, because I was simplifying the problem in only one dimension: target size. Of course, it becomes far more intuitive to break down the problem when you ALSO decrease the coin types involved |
+|      |      |                                                                          Implementing the theory wasnt too difficult. At first my recursive memoized function didn't work. I had to mess around in the debugger to realize that the include case's condition shouldn't require target - coins[n] to be greater than 0, because it can be equal to 0 too. |
+|      |      |                                                                                        My tabulation function ran smoothly. I had a similarly small error, for this function I mixed up my base case for using zero coin types and put 1, because I was considering the case of making 0 cents with 0 coins. Once I fixed this, both my functions worked |
+|      |      |                                                                                                                                                                                                                                                                                                                                                          |
 
 
-To add a new row to the table, click into a cell and then hit shift-enter.
+To add a new row to the table, click into a cell and then hit shift-ent
